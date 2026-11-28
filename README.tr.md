@@ -1,5 +1,7 @@
 # NetProbe: UDP Tabanlı Güvenilir Dosya Aktarımı
 
+🌐 [English](README.md) | [Türkçe](README.tr.md)
+
 NetProbe, UDP üzerinde çalışan güvenilir dosya aktarımı, trafik loglama ve ağ performans analizi projesidir. UDP kendi başına teslim garantisi vermediği için proje; sequence number, ACK, timeout, retransmission, duplicate packet kontrolü ve SHA-256 bütünlük doğrulamasını uygulama katmanında elle uygular.
 
 Ana aktarım yöntemi: **UDP + Stop-and-Wait ARQ**.
