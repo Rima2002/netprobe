@@ -16,8 +16,6 @@
 
 **An experimental file-transfer system that implements reliability mechanisms over UDP and analyzes network performance under different conditions.**
 
-🌐 **Documentation:** [English](README.md) | [Türkçe](README.tr.md)
-
 </div>
 
 ---
